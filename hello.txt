@@ -19,3 +19,8 @@ GitHub에 있는 원격 저장소의 main 브랜치야.
 내 컴퓨터에 있는 로컬 main 브랜치야.
 6. first commit
 해당 커밋을 만들 때 작성한 메시지야.
+
+git log --oneline --graph --all --decorate 
+그래프 조회
+
+설치되어 있다면 Ctrl + Shift + P를 누르고 Git Graph를 검색해서 실행하면 돼.
