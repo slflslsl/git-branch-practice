@@ -1,1 +1,21 @@
 Git branch practice!
+
+ㅋㅋㅋ 이 한 줄에 지금 Git 상태가 전부 들어 있어. 하나씩 해석해 보자.
+* abc1234 (HEAD -> review, origin/main, main) first commit
+
+
+1. *
+커밋 하나를 나타내는 표시야.
+2. abc1234
+커밋의 고유 식별 번호야. 정확히는 긴 커밋 해시의 앞부분을 보여주는 거야.
+3. (HEAD -> review)
+여기가 중요해!
+- HEAD: 내가 현재 작업 중인 위치를 가리킴.
+- review: 현재 브랜치 이름.
+- HEAD -> review: 지금 review 브랜치에 있다는 뜻.
+4. origin/main
+GitHub에 있는 원격 저장소의 main 브랜치야.
+5. main
+내 컴퓨터에 있는 로컬 main 브랜치야.
+6. first commit
+해당 커밋을 만들 때 작성한 메시지야.
